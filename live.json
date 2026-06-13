@@ -1,0 +1,40 @@
+{
+  "sites": [
+    {
+      "key": "kanqiu",
+      "name": "⚽ 足球直播｜看球穩定版",
+      "type": 3,
+      "api": "csp_KanqiuGuard",
+      "searchable": 0,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "alllive",
+      "name": "📺 一直播｜直播源",
+      "type": 3,
+      "api": "csp_AllliveGuard",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "huya",
+      "name": "🐯 虎牙｜體育直播",
+      "type": 3,
+      "api": "csp_HuyaGuard",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "douyu",
+      "name": "🐟 斗魚｜直播備用",
+      "type": 3,
+      "api": "csp_DouyuGuard",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    }
+  ]
+}
